@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Usha's Friend Quiz</title>
+ 
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#74ebd5,#9face6);
+    padding:20px;
+}
+ 
+.container{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+}
+ 
+h1{
+    text-align:center;
+}
+ 
+.question{
+    margin-bottom:25px;
+}
+ 
+textarea{
+    width:100%;
+    height:100px;
+}
+ 
+button{
+    padding:12px 20px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+ 
+#result{
+    margin-top:30px;
+    background:#f5f5f5;
+    padding:20px;
+    border-radius:10px;
+}
+</style>
+</head>
+ 
+<body>
+ 
+<div class="container">
+ 
+<h1>😄 Usha's Friendship Quiz 😄</h1>
+ 
+<div class="question">
+<h3>1. Who am I to you?</h3>
+ 
+<input type="radio" name="q1"> Best Friend<br>
+<input type="radio" name="q1"> Close Friend<br>
+<input type="radio" name="q1"> Stranger<br>
+<input type="radio" name="q1"> You Don't Know 😆<br>
+<input type="radio" name="q1"> Girlfriend ❤️
+</div>
+ 
+<div class="question">
+<h3>2. Do you want to go out with me?</h3>
+ 
+<input type="radio" name="q2"> Yes<br>
+<input type="radio" name="q2"> No
+</div>
+ 
+<div class="question">
+<h3>3. Where should we go?</h3>
+ 
+<select>
+<option>Park 🌳</option>
+<option>McDonald's 🍔</option>
+<option>Namba 🏙️</option>
+<option>Your House 🏠</option>
+</select>
+</div>
+ 
+<div class="question">
+<h3>4. I am so hungry! What food will you buy?</h3>
+ 
+<select>
+<option>Pizza 🍕</option>
+<option>McDonald's 🍔</option>
+<option>Rice and Meat 🍛</option>
+<option>Kottu 😋</option>
+</select>
+</div>
+ 
+<div class="question">
+<h3>5. Why am I so boring? 😆</h3>
+ 
+<textarea placeholder="Give your own answer"></textarea>
+</div>
+ 
+<div class="question">
+<h3>6. Am I beautiful?</h3>
+ 
+<input type="radio" name="q6"> Yes ❤️<br>
+<input type="radio" name="q6"> No 😅
+</div>
+ 
+<div class="question">
+<h3>7. Do you like me?</h3>
+ 
+<input type="radio" name="q7"> Yes 😊<br>
+<input type="radio" name="q7"> No 😆
+</div>
+ 
+<div class="question">
+<h3>8. What habit should Usha change?</h3>
+ 
+<textarea placeholder="Your opinion"></textarea>
+</div>
+ 
+<button onclick="finishQuiz()">
+Submit Answers ✅
+</button>
+ 
+<div id="result"></div>
+ 
+</div>
+ 
+<script>
+ 
+function finishQuiz(){
+ 
+document.getElementById("result").innerHTML = `
+<h2>🎉 Thank You!</h2>
+ 
+<p>
+Thank you for completing Usha's Friendship Quiz 😄
+</p>
+ 
+<h3>⭐ Friendship Level: 100/100 ⭐</h3>
+`;
+ 
+}
+ 
+</script>
+ 
+</body>
+</html>
